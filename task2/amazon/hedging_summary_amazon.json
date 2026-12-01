@@ -1,0 +1,142 @@
+{
+  "rows": 54315,
+  "hedge_rate_mean": 0.05550236976523415,
+  "hedge_rate_median": 0.0,
+  "certainty_rate_mean": 0.020595777782442426,
+  "certainty_rate_median": 0.0,
+  "zero_hedge_pct": 78.18466353677621,
+  "zero_certainty_pct": 90.54957194145264,
+  "zero_both_pct": 71.86596704409463,
+  "top_10_hedges": [
+    [
+      "a bit",
+      2642
+    ],
+    [
+      "i think",
+      2078
+    ],
+    [
+      "seems",
+      1805
+    ],
+    [
+      "probably",
+      1430
+    ],
+    [
+      "maybe",
+      1393
+    ],
+    [
+      "might",
+      1219
+    ],
+    [
+      "seem",
+      1087
+    ],
+    [
+      "kind of",
+      974
+    ],
+    [
+      "not sure",
+      881
+    ],
+    [
+      "seemed",
+      544
+    ]
+  ],
+  "top_10_certainty": [
+    [
+      "definitely",
+      4372
+    ],
+    [
+      "for sure",
+      275
+    ],
+    [
+      "clearly",
+      267
+    ],
+    [
+      "i'm sure",
+      262
+    ],
+    [
+      "obviously",
+      238
+    ],
+    [
+      "guarantee",
+      106
+    ],
+    [
+      "surely",
+      58
+    ],
+    [
+      "no doubt",
+      32
+    ],
+    [
+      "guaranteed",
+      28
+    ],
+    [
+      "without a doubt",
+      24
+    ]
+  ],
+  "top_10_overall": [
+    [
+      "definitely",
+      4372
+    ],
+    [
+      "a bit",
+      2642
+    ],
+    [
+      "i think",
+      2078
+    ],
+    [
+      "seems",
+      1805
+    ],
+    [
+      "probably",
+      1430
+    ],
+    [
+      "maybe",
+      1393
+    ],
+    [
+      "might",
+      1219
+    ],
+    [
+      "seem",
+      1087
+    ],
+    [
+      "kind of",
+      974
+    ],
+    [
+      "not sure",
+      881
+    ]
+  ],
+  "original_rows": 54372,
+  "excluded_rows": 57,
+  "lexicon_sizes": {
+    "hedging": 36,
+    "certainty": 20
+  }
+}
