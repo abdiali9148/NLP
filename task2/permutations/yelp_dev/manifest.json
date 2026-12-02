@@ -1,0 +1,203 @@
+[
+  {
+    "dataset": "yelp_dev",
+    "group": "length",
+    "seed": 42,
+    "rows": 51897,
+    "columns": [
+      "n_words",
+      "n_sents"
+    ],
+    "filename": "length_seed42.parquet"
+  },
+  {
+    "dataset": "yelp_dev",
+    "group": "length",
+    "seed": 123,
+    "rows": 51897,
+    "columns": [
+      "n_words",
+      "n_sents"
+    ],
+    "filename": "length_seed123.parquet"
+  },
+  {
+    "dataset": "yelp_dev",
+    "group": "length",
+    "seed": 2026,
+    "rows": 51897,
+    "columns": [
+      "n_words",
+      "n_sents"
+    ],
+    "filename": "length_seed2026.parquet"
+  },
+  {
+    "dataset": "yelp_dev",
+    "group": "structural",
+    "seed": 42,
+    "rows": 51897,
+    "columns": [
+      "sent_len_mean",
+      "sent_len_var",
+      "dep_depth_mean"
+    ],
+    "filename": "structural_seed42.parquet"
+  },
+  {
+    "dataset": "yelp_dev",
+    "group": "structural",
+    "seed": 123,
+    "rows": 51897,
+    "columns": [
+      "sent_len_mean",
+      "sent_len_var",
+      "dep_depth_mean"
+    ],
+    "filename": "structural_seed123.parquet"
+  },
+  {
+    "dataset": "yelp_dev",
+    "group": "structural",
+    "seed": 2026,
+    "rows": 51897,
+    "columns": [
+      "sent_len_mean",
+      "sent_len_var",
+      "dep_depth_mean"
+    ],
+    "filename": "structural_seed2026.parquet"
+  },
+  {
+    "dataset": "yelp_dev",
+    "group": "entities",
+    "seed": 42,
+    "rows": 51897,
+    "columns": [
+      "ner_density",
+      "ner_named_density"
+    ],
+    "filename": "entities_seed42.parquet"
+  },
+  {
+    "dataset": "yelp_dev",
+    "group": "entities",
+    "seed": 123,
+    "rows": 51897,
+    "columns": [
+      "ner_density",
+      "ner_named_density"
+    ],
+    "filename": "entities_seed123.parquet"
+  },
+  {
+    "dataset": "yelp_dev",
+    "group": "entities",
+    "seed": 2026,
+    "rows": 51897,
+    "columns": [
+      "ner_density",
+      "ner_named_density"
+    ],
+    "filename": "entities_seed2026.parquet"
+  },
+  {
+    "dataset": "yelp_dev",
+    "group": "lexical",
+    "seed": 42,
+    "rows": 51897,
+    "columns": [
+      "mattr",
+      "mattr_is_plain_ttr"
+    ],
+    "filename": "lexical_seed42.parquet"
+  },
+  {
+    "dataset": "yelp_dev",
+    "group": "lexical",
+    "seed": 123,
+    "rows": 51897,
+    "columns": [
+      "mattr",
+      "mattr_is_plain_ttr"
+    ],
+    "filename": "lexical_seed123.parquet"
+  },
+  {
+    "dataset": "yelp_dev",
+    "group": "lexical",
+    "seed": 2026,
+    "rows": 51897,
+    "columns": [
+      "mattr",
+      "mattr_is_plain_ttr"
+    ],
+    "filename": "lexical_seed2026.parquet"
+  },
+  {
+    "dataset": "yelp_dev",
+    "group": "hedging",
+    "seed": 42,
+    "rows": 51897,
+    "columns": [
+      "hedge_rate",
+      "certainty_rate"
+    ],
+    "filename": "hedging_seed42.parquet"
+  },
+  {
+    "dataset": "yelp_dev",
+    "group": "hedging",
+    "seed": 123,
+    "rows": 51897,
+    "columns": [
+      "hedge_rate",
+      "certainty_rate"
+    ],
+    "filename": "hedging_seed123.parquet"
+  },
+  {
+    "dataset": "yelp_dev",
+    "group": "hedging",
+    "seed": 2026,
+    "rows": 51897,
+    "columns": [
+      "hedge_rate",
+      "certainty_rate"
+    ],
+    "filename": "hedging_seed2026.parquet"
+  },
+  {
+    "dataset": "yelp_dev",
+    "group": "controls",
+    "seed": 42,
+    "rows": 51897,
+    "columns": [
+      "review_year",
+      "business_review_count"
+    ],
+    "filename": "controls_seed42.parquet"
+  },
+  {
+    "dataset": "yelp_dev",
+    "group": "controls",
+    "seed": 123,
+    "rows": 51897,
+    "columns": [
+      "review_year",
+      "business_review_count"
+    ],
+    "filename": "controls_seed123.parquet"
+  },
+  {
+    "dataset": "yelp_dev",
+    "group": "controls",
+    "seed": 2026,
+    "rows": 51897,
+    "columns": [
+      "review_year",
+      "business_review_count"
+    ],
+    "filename": "controls_seed2026.parquet"
+  }
+]
